@@ -1,5 +1,26 @@
-# 💫 About Me:
-🔭 I’m currently working on  <br>Project Building and Development<br><br>👯 I’m looking to collaborate on  <br>- Open Source Projects  <br>- Full Stack Web Applications  <br><br>🤝 I’m looking for help with  <br>- Kubernetes & Docker Optimization  <br>- Cloud Security Best Practices  <br>- CI/CD Automation at Scale  <br><br>🌱 I’m currently learning  <br>- Cyber Security & Ethical Hacking  <br>- Docker & Kubernetes  <br>- Cloud Infrastructure & Automation  <br>- Secure CI/CD Pipelines  <br><br>💬 Ask me about  <br>- MERN Stack Development  <br>- Firebase Integration  <br>- Cloudflare Deployment  <br>- AI Coding Tools  <br><br>⚡ Fun fact  <br>- If I am not coding then I am probably spending times with my friends
+# 💫 About Me
+
+<img align="right" height="150" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdXFoY3NwY3M4d2R2OWtxaTR4eG41aDdyYjNnZmI1cDVhYm91eG0zNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l0HlNaQ6gWfllcjDO/giphy.gif"/>
+
+🚀 Building modern web applications & scalable cloud projects
+
+⚡ Exploring Cybersecurity, Automation & AI-powered workflows
+
+🌱 Currently learning Docker, Kubernetes & Secure CI/CD
+
+💻 Ask me about MERN Stack, Firebase & Cloudflare
+
+🤝 Open to collaborating on Open Source & Full Stack Projects
+
+🎯 If I'm not coding, I'm probably vibing with friends ☕
+
+<br clear="both"/>
+
+<div align="center">
+
+![](https://komarev.com/ghpvc/?username=whysoharryy\&style=for-the-badge\&color=blueviolet)
+
+</div>
 
 
 ## 🌐 Socials:
